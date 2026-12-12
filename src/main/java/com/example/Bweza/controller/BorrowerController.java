@@ -36,8 +36,6 @@ public class BorrowerController {
             Borrower createdBorrower = borrowerService.createBorrower(borrower);
             BorrowersDto borrowersDto = new BorrowersDto(
                     createdBorrower.getId(),
-                    createdBorrower.getFirstName(),
-                    createdBorrower.getLastName(),
                     createdBorrower.getCreditAmount()
 
 

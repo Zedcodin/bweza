@@ -18,8 +18,6 @@ public class Borrower {
     @Id
     @GeneratedValue
     private  Long Id;
-    private  String firstName;
-    private  String lastName;
     private  double creditAmount;
     private  String note;
     private  LocalDate createdAt;

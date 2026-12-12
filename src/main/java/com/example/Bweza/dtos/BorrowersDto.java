@@ -11,8 +11,6 @@ import java.time.LocalDate;
 
 public record BorrowersDto(
           Long Id,
-          String    firstName,
-          String    lastName,
           double    creditAmount
  
 

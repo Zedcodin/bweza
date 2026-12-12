@@ -1,8 +1,6 @@
 package com.example.Bweza.modal;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -20,4 +18,6 @@ public class User {
     private String firstName;
     private String lastName;
     private String password;
+    @Column(nullable = false, unique = true)
+    private String email;
 }
